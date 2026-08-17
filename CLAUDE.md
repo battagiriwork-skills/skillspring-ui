@@ -2,7 +2,7 @@
 
 React 19 + TypeScript + Vite 6 frontend for SkillSpring, a PK-5 learning platform. Needs the backend (`skillspring` repo) running on `:8080`.
 
-If you have the full workspace checked out, see `../CLAUDE.md` for the cross-project overview and `../.claude/docs/` for topic-specific docs (subscriptions, deployment).
+All cross-project docs (overview, subscriptions, deployment, DB schema) now live in the sibling `skillspring` repo — see `../skillspring/CLAUDE.md` and `../skillspring/.claude/docs/` if you have both checked out, or https://github.com/battagiriwork-skills/skillspring otherwise.
 
 ## Run it
 
