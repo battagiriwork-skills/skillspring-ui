@@ -1,0 +1,329 @@
+.catalog-page {
+  position: relative;
+  min-height: 100%;
+  overflow-x: hidden;
+  background: var(--bg);
+}
+
+.catalog-page::before,
+.catalog-page::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(70px);
+  opacity: 0.5;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.catalog-page::before {
+  width: 460px;
+  height: 460px;
+  background: var(--cream-shape-a);
+  top: -180px;
+  left: -160px;
+}
+
+.catalog-page::after {
+  width: 380px;
+  height: 380px;
+  background: var(--cream-shape-c);
+  top: 420px;
+  right: -140px;
+}
+
+.catalog-header {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 32px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+
+.catalog-header::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent), var(--chip-reading-ink), var(--chip-science-ink));
+}
+
+.catalog-brand {
+  font-weight: 800;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.catalog-brand span {
+  color: var(--accent);
+}
+
+.catalog-account {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+}
+
+.catalog-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.8rem;
+  flex-shrink: 0;
+}
+
+.catalog-account button {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  color: var(--ink);
+}
+
+.catalog-account button:hover {
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+.catalog-main {
+  position: relative;
+  z-index: 1;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 36px 24px 64px;
+}
+
+.catalog-main h1 {
+  margin: 0 0 6px;
+  font-size: 1.75rem;
+}
+
+.catalog-subtitle {
+  color: var(--ink-soft);
+  margin: 0 0 28px;
+}
+
+.catalog-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  margin-bottom: 28px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--line);
+}
+
+.filter-group {
+  min-width: 0;
+}
+
+.filter-label {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin-bottom: 10px;
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.grade-chip {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink-soft);
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 7px 13px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.grade-chip.active {
+  background: var(--ink);
+  color: #fff;
+  border-color: var(--ink);
+}
+
+.subject-filter-chip {
+  border: none;
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 7px 14px;
+  border-radius: 999px;
+}
+
+.subject-filter-all {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--ink-soft);
+}
+
+.subject-filter-all.active {
+  background: var(--ink);
+  color: #fff;
+}
+
+.subject-filter-math {
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+}
+
+.subject-filter-math.active {
+  background: var(--accent);
+  color: #fff;
+}
+
+.subject-filter-reading {
+  background: var(--chip-reading-bg);
+  color: var(--chip-reading-ink);
+}
+
+.subject-filter-reading.active {
+  background: var(--chip-reading-ink);
+  color: #fff;
+}
+
+.subject-filter-science {
+  background: var(--chip-science-bg);
+  color: var(--chip-science-ink);
+}
+
+.subject-filter-science.active {
+  background: var(--chip-science-ink);
+  color: #fff;
+}
+
+.catalog-status {
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+}
+
+.catalog-error {
+  background: var(--danger-soft);
+  color: var(--danger);
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 0.88rem;
+  margin-bottom: 16px;
+}
+
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.material-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.material-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -14px rgba(30, 34, 51, 0.3);
+}
+
+.material-card.subject-math {
+  border-top-color: var(--accent);
+}
+
+.material-card.subject-reading {
+  border-top-color: var(--chip-reading-ink);
+}
+
+.material-card.subject-science {
+  border-top-color: var(--chip-science-ink);
+}
+
+.material-card-top {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.material-grade {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--ink-soft);
+  border: 1px solid var(--line);
+}
+
+.material-premium {
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: var(--cta-soft);
+  color: var(--cta-hover);
+}
+
+.material-card h2 {
+  font-size: 1.05rem;
+  margin: 4px 0 0;
+}
+
+.material-card p {
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+  margin: 0;
+  flex: 1;
+}
+
+.material-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+
+.material-type {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.76rem;
+  color: var(--ink-soft);
+}
+
+.material-download {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent-ink);
+  text-decoration: none;
+}
+
+.material-download:hover {
+  text-decoration: underline;
+}
