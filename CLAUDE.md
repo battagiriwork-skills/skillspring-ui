@@ -30,7 +30,7 @@ Test login: `curltest@example.com` / `TestPass123`.
 
 ## Git
 
-Remote: `https://github.com/battagiriwork-skills/skillspring-ui.git`. Committed locally on `main`, but the push is currently blocked by a 403 permission error from GitHub — needs repo access fixed on the GitHub side, then `git push -u origin main`.
+Remote: `https://github.com/battagiriwork-skills/skillspring-ui.git`. Pushed to `main`.
 
 ## Not built yet
 
